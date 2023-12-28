@@ -11,7 +11,7 @@
 - Line :
 - Line :
 - Line :
-- Line :
+- Line 11: Exports the `App` component as the default export from this file. This makes it possible to import and use the `App` component in other parts of the application.
 ```javascript
 1 import Todo from "./Components/Todo";
 2

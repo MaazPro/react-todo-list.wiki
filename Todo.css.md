@@ -1,22 +1,19 @@
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 1 - 2: Sets the width of the element with the class .todo to 600 pixels.
+- Line 3: Specifies a minimum height of 732 pixels for the same element
+- Line 4: Rounds the corners of the element with a class of .todo with a border radius of 20 pixels.
+- Line 5: Sets the background color of the element to white (`#fff`).
+- Line 6: Centers the element horizontally using `margin: auto`.
+- Line 7: :Adds a top margin of 174 pixels and a bottom margin of 100 pixels
+- Line 8: Turns the element into a flex container.
+- Line 9: Sets the flex direction to column, arranging child elements vertically.
+- Line 10: Sets padding to 0 pixels on the top and bottom and 44 pixels on the left and right.
+- Line 11: Adds additional bottom padding of 30 pixels.
+- Line 13: Enables vertical scrolling inside the element when the content overflows.
+- Line 15 - 16: Adds a top margin of 84 pixels to the element with the class .todo-header.
+- Line 17: Sets the text color to #002765, which is a specific shade of blue.
+- Line 18: Sets the font size to 36 pixels.
+- Line 19: Sets the font weight to 600, indicating a relatively bold text.
+- Line 20: Sets the line height to 34 pixels.
 - Line :
 - Line :
 - Line :

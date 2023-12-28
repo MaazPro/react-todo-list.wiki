@@ -14,6 +14,6 @@
 6 ReactDOM.createRoot(document.getElementById('root')).render(
 7  <React.StrictMode>
 8    <App />
-9  </React.StrictMode>,
+9  </React.StrictMode>
 10 )
 ```

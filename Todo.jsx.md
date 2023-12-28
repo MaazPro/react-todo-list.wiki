@@ -14,47 +14,31 @@
     - Local Storage Retrieval (`setTodos and count`): Retrieves the stored todos from local storage using `JSON.parse(localStorage.getItem("todos"))`. Sets the retrieved `todos` to the state variable todos using `setTodos`. 
    - Retrieves the stored count from local storage using `localStorage.getItem("todos_count")`. Updates a variable (`count`) with the retrieved count.
    - The empty dependency array (`[]`) ensures that this effect runs only once, similar to the behavior of `componentDidMount`.
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 19 - 25:-
+    - Effect Triggering:
+       - This code uses the `useEffect` hook, which is triggered whenever the `todos` dependency changes.
+    - Timeout Function:
+       - Uses `setTimeout` to delay the execution of the function inside it by 100 milliseconds. 
+    - Console Log:
+        - Logs the current value of the `todos` variable to the console.
+    - Local Storage Update:
+         - Converts the todos array to a JSON string using `JSON.stringify`.
+         - Stores the stringified JSON in the local storage under the key "todos" using `localStorage.setItem`.
+     - Effect Dependency (`[todos]`):
+         - The effect runs whenever the todos dependency changes, ensuring that the local storage is updated after any changes to the `todos` array.
+- Line 26 -39:-
+  - Root Element:
+      - The JSX code is enclosed in a `div` with a class name of "todo."
+   - Header Section:
+      - Contains a header with the text "To-Do List" styled with the class "todo-header."
+   - Add Task Section:
+       - Provides an input field (`inputRef`) for adding tasks with a placeholder and a class name "todo-input."
+       - Includes a button with the text "ADD" that triggers the `add` function when clicked.
+   - Todo List Section:
+       - Maps over the `todos` array and renders a `TodoItems` component for each item.   
+       - Passes relevant properties (`key`, `setTodos`, `no`, `display`, `text`) to the `TodoItems` component.
+   - TodoItems Component:
+       - The TodoItems component is responsible for rendering individual todo items and handling their interactions. The component receives properties such as `key`, `setTodos`, `no`, `display`, and `text`.
 - Line 42: Exports the `Todo` component.
 ```javascript
 1 import { useEffect, useRef, useState } from 'react';

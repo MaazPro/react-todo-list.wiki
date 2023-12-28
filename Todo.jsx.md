@@ -3,10 +3,14 @@
 - Line 3: `TodoItems` component is imported. This suggests that there is a separate React component defined in the 'TodoItems.js' file that is being used in the current file.
 - Line 4: A variable count and initializes it to 0. 
 - Line 5: `Todo` functional component
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 6: Initializes a state variable `todos` using the `useState` hook. `todos` is an array that will store todo items.
+- Line 7: Initializes a ref (`inputRef`) using the `useRef` hook. `inputRef` will be used to reference an input element in the DOM.
+- Line 8 - 12: Add function that captures data from user input which is then stored in the browser's local storage.
+   - Appends a new object to the `todos` array using the spread operator (`...`).
+   - The new object has properties `no` (incremented `count`), `text` (input value), and `displa`y (empty string).
+   - Sets the value of the input element referenced by `inputRef` to an empty string.
+   - Sets an item in the local storage with key "todos_count" and value `count`.
+- Line 14 - 17:
 - Line :
 - Line :
 - Line :

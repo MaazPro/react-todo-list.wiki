@@ -10,7 +10,10 @@
    - The new object has properties `no` (incremented `count`), `text` (input value), and `displa`y (empty string).
    - Sets the value of the input element referenced by `inputRef` to an empty string.
    - Sets an item in the local storage with key "todos_count" and value `count`.
-- Line 14 - 17:
+- Line 14 - 17: This code uses the `useEffect` hook, which is executed after the initial render of the component.
+    - Local Storage Retrieval (`setTodos and count`): Retrieves the stored todos from local storage using `JSON.parse(localStorage.getItem("todos"))`. Sets the retrieved `todos` to the state variable todos using `setTodos`. 
+   - Retrieves the stored count from local storage using `localStorage.getItem("todos_count")`. Updates a variable (`count`) with the retrieved count.
+   - The empty dependency array (`[]`) ensures that this effect runs only once, similar to the behavior of `componentDidMount`.
 - Line :
 - Line :
 - Line :

@@ -14,62 +14,44 @@
 - Line 18: Sets the font size to 36 pixels.
 - Line 19: Sets the font weight to 600, indicating a relatively bold text.
 - Line 20: Sets the line height to 34 pixels.
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 22: Applies the CSS class `.todo-add` to an element.
+- Line 23: Sets the display property to flex, turning the element into a flex container.
+- Line 24: The center value `centers` the content along the main axis.
+- Line 25: Aligns the child elements vertically within the flex container. The center value `centers` the content along the cross axis.
+- Line 26: Adds a top margin of 45 pixels to the element with the class `.todo-add`.
+- Line 28: Applies the CSS class `.todo-input` to an input element.
+- Line 29: Sets the border radius to 50 pixels, creating rounded corners.
+- Line 30: Sets the background color to #edeef0, which is a light gray shade.
+- Line 31: Removes the border around the input element.
+- Line 32: Removes the default outline styling when the input is focused.
+- Line 33: Sets the width of the input element to 576 pixels.
+- Line 34: Sets the height of the input element to 80 pixels.
+- Line 35: Adds left padding of 35 pixels to the input element.
+- Line 36: Sets the font size of the text inside the input element to 20 pixels.
+- Line 38: Applies the CSS class `.todo-add-btn` to an element.
+- Line 39: Sets the border radius to 50 pixels, creating rounded corners.
+- Line 40: Sets the background color to #ff6739, which is a shade of orange.
+- Line 41: Sets the width of the element to 187 pixels.
+- Line 42: Sets the height of the element to 80 pixels.
+- Line 43: Turns the element into a flex container.
+- Line 44 - 45: Centers its child elements both horizontally and vertically within the container.
+- Line 46: Adjusts the left margin of the element by -100 pixels, moving it to the left.
+- Line 47: Sets the text color to white (#fff).
+- Line 48: Sets the font size to 26 pixels.
+- Line 49: Sets the font weight to 600, indicating a relatively bold text.
+- Line 50: Changes the cursor to a pointer when hovering over the element, indicating that it is clickable.
+- Line 53: This is a media query that targets screens with a maximum width of 600 pixels.
+- Line 54-55: Adjusts the width of the element with the class .todo to 250 pixels for small screens.
+- Line 56: Sets a minimum height of 400 pixels for the same element.
+- Line 58: Modifies the styles of the input element with the class `.todo-input` for small screens.
+- Line :Sets the width to 250 pixels, height to 40 pixels, left padding to 35 pixels, font size to 12 pixels, and additional left padding to 17 pixels.
+- Line 59-63: Sets the width to 250 pixels, height to 40 pixels, left padding to 35 pixels, font size to 12 pixels, and additional left padding to 17 pixels.
+- Line 65: Modifies the styles of the button element with the class `.todo-add-btn` for small screens.
+- Line 66-69:Sets the width to 93 pixels, height to 40 pixels, left margin to -50 pixels, and font size to 13 pixels.
+- Line 71: Modifies the styles of the element with the class .todo-header for small screens.
+- Line 66-69: Sets the width to 93 pixels, height to 40 pixels, left margin to -50 pixels, and font size to 13 pixels.
+- Line 72-76: Sets the top margin to 42 pixels, text color to #002765 (a shade of blue), font size to 18 pixels, font weight to 600, and line height to 17 pixels.
+
 ``` css 
 1 .todo{
 2    width: 600px;

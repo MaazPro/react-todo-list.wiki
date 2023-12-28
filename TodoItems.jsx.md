@@ -20,18 +20,13 @@
 - Line 19 - 21: If the display style is already set, resets it to an empty string (removing the strikethrough style).
 - Line 22: Exits the loop once the matching todo item is found and its display style is toggled.
 - Line 25: Updates the state of todos using the `setTodos` function. A state-setting function passed down as a prop from a parent component. The new state (`data`) reflects the updated display style of the toggled todo item.
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 28: The component returns JSX, representing the structure and content to be rendered.
+- Line 29: The outermost `<div>` has a class name 'todoitems'. This serves as a container for the todo item.
+- Line 30: Represents the container for the todo item. It has a dynamic class name based on the `display` prop. The `onClick` event is set to invoke the `toggle` function with the `no` prop when clicked.
+- Line 31: Conditionally renders an image inside the todo item container based on the `display` prop. If `display` is an empty string, it shows the 'not_tick' image; otherwise, it shows the 'tick' image.
+- Line 32: Displays the text content of the todo item inside a `<div>` with the class 'todoitems-text'.
+- Line 34: Displays an image (delete icon) with a click event that invokes the `deleteTodo` function with the `no` prop when clicked. The image source is determined by the 'cross' import.
+
 ```javascript
 1 import './CSS/TodoItems.css';
 2 import tick from './Assets/tick.png';

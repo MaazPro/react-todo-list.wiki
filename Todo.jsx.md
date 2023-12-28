@@ -1,3 +1,8 @@
+- Line 1: `useEffect`, `useRef`, and `useState` are imported from the 'react' library. These are React hooks used for managing side effects, accessing and interacting with the DOM, and managing state in functional components.
+- Line 2: The './CSS/Todo.css' file is imported, suggesting that there is an external CSS file named 'Todo.css' for styling purposes.
+- Line 3: `TodoItems` component is imported. This suggests that there is a separate React component defined in the 'TodoItems.js' file that is being used in the current file.
+- Line 4: A variable count and initializes it to 0. 
+- Line 5: `Todo` functional component
 - Line :
 - Line :
 - Line :
@@ -43,12 +48,7 @@
 - Line :
 - Line :
 - Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 42: Exports the `Todo` component.
 ```javascript
 1 import { useEffect, useRef, useState } from 'react';
 2 import './CSS/Todo.css';
